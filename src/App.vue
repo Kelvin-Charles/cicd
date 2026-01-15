@@ -4,6 +4,7 @@
     <FeaturesSection />
     <BenefitsSection />
     <HowItWorksSection />
+    <TrainingSection />
     <CTASection />
     <FooterSection />
   </div>
@@ -14,6 +15,7 @@ import HeroSection from './components/HeroSection.vue'
 import FeaturesSection from './components/FeaturesSection.vue'
 import BenefitsSection from './components/BenefitsSection.vue'
 import HowItWorksSection from './components/HowItWorksSection.vue'
+import TrainingSection from './components/TrainingSection.vue'
 import CTASection from './components/CTASection.vue'
 import FooterSection from './components/FooterSection.vue'
 </script>

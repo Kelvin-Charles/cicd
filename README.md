@@ -45,16 +45,55 @@ The built files will be in the `dist` directory.
 npm run preview
 ```
 
+## Deployment
+
+This project includes a GitHub Actions workflow for automated deployment to Hostinger via FTP.
+
+### Setting Up GitHub Actions Secrets
+
+Before deploying, you need to configure the following secrets in your GitHub repository:
+
+1. Go to your repository on GitHub
+2. Navigate to **Settings** → **Secrets and variables** → **Actions**
+3. Click **New repository secret** and add the following:
+
+   - `FTP_SERVER`: Your Hostinger FTP server address (e.g., `ftp.yourdomain.com`)
+   - `FTP_USERNAME`: Your FTP username
+   - `FTP_PASSWORD`: Your FTP password
+
+### Deployment Workflow
+
+The workflow automatically:
+- Triggers on push to `main` or `master` branch
+- Can also be triggered manually via GitHub Actions UI
+- Builds the Vue.js application
+- Deploys the `dist` folder to Hostinger via FTP
+
+### Manual Deployment
+
+If you prefer to deploy manually:
+
+1. Build the application:
+```bash
+npm run build
+```
+
+2. Upload the contents of the `dist` folder to your Hostinger hosting via FTP client
+
 ## Project Structure
 
 ```
 cicdDemo/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
 ├── src/
 │   ├── components/
 │   │   ├── HeroSection.vue
 │   │   ├── FeaturesSection.vue
 │   │   ├── BenefitsSection.vue
 │   │   ├── HowItWorksSection.vue
+│   │   ├── TrainingSection.vue
 │   │   ├── CTASection.vue
 │   │   └── FooterSection.vue
 │   ├── App.vue
@@ -70,6 +109,7 @@ cicdDemo/
 - **Vue.js 3** - Progressive JavaScript framework
 - **Vite** - Next-generation frontend build tool
 - **CSS3** - Modern styling with gradients and animations
+- **GitHub Actions** - CI/CD automation for deployment
 
 ## Sections
 
@@ -77,8 +117,9 @@ cicdDemo/
 2. **Features Section** - Overview of CI/CD capabilities
 3. **Benefits Section** - Why choose CI/CD with visual pipeline
 4. **How It Works** - Step-by-step explanation of the CI/CD process
-5. **CTA Section** - Call-to-action for getting started
-6. **Footer** - Links and company information
+5. **Training Section** - Dropzone Developer Training program mentored by MicroSkills
+6. **CTA Section** - Call-to-action for getting started
+7. **Footer** - Links and company information
 
 ## Customization
 
