@@ -3,7 +3,7 @@
     <div class="container">
       <div class="hero-content">
         <h1 class="hero-title">
-          Hey Dropping Zone!!! Streamline Your Development with
+          Streamline Your Development with
           <span class="gradient-text">CI/CD</span>
         </h1>
         <p class="hero-subtitle">
